@@ -1,0 +1,376 @@
+{
+  "name": "Ashish Upadhyaya",
+  "role": "IT Support & Operations Manager",
+  "specialism": "Business Systems Specialist",
+  "location": "Kathmandu, Nepal",
+  "email": "aashishbw@gmail.com",
+  "phone": "+977 9844392376",
+  "phoneLink": "+9779844392376",
+  "summary": "I help organizations resolve application issues and maintain reliable IT operations.",
+  "biography": [
+    "I am an IT support, operations, and business systems professional with 11+ years of experience across technology, financial services, education, and business operations. My background connects technical troubleshooting and networking with the business applications people rely on every day.",
+    "From school technology operations to cooperative banking and education consultancy, I have worked where reliable systems and clear communication matter every day. Most recently, I brought that perspective to business software support and service coordination at Devanasoft, and I now work in the Balance CBS Support Department.",
+    "My work with AECS CRM includes business requirements analysis, system planning, implementation coordination, workflow management, and technical oversight. I focus on making business software useful to the people and processes it supports."
+  ],
+  "experience": [
+    {
+      "id": "experience-balancecbs",
+      "title": "Support Department",
+      "organisation": "Balance CBS",
+      "dates": "29 November 2026 – Present",
+      "duration": "Current role",
+      "body": "Working in the Balance CBS Support Department.",
+      "category": "Professional",
+      "published": true
+    },
+    {
+      "id": "experience-1",
+      "title": "Support Manager",
+      "organisation": "Devanasoft Pvt. Ltd. · Gatthaghar, Kathmandu",
+      "dates": "28 September 2026 – 28 November 2026",
+      "duration": "2 months",
+      "body": "Supported business application users by investigating software issues and guiding them through practical resolutions.\nCoordinated day-to-day technical support activities and customer assistance.",
+      "category": "Professional",
+      "published": true,
+      "overview": "Former business application support and service coordination role at Devanasoft.",
+      "technical": "Investigated software issues and guided users through practical resolutions.",
+      "business": "Coordinated daily support activities and customer assistance.",
+      "achievements": ""
+    },
+    {
+      "id": "experience-2",
+      "title": "Finance & Technical Head",
+      "organisation": "Abroad Education Consultancy Services Pvt. Ltd. · Bagbazar, Kathmandu",
+      "dates": "",
+      "duration": "2+ years",
+      "body": "Connected financial administration with technical operations in an education consultancy.\nCombined business administration and IT support to address everyday office needs.",
+      "category": "Professional",
+      "published": true,
+      "overview": "Combined finance and technical responsibilities in an education consultancy.",
+      "technical": "Translated operational needs into CRM software requirements, reviewed system functionality, and supported users.",
+      "business": "Coordinated CRM module implementation, business process management, system planning, and technical oversight alongside finance and technical operations.",
+      "achievements": ""
+    },
+    {
+      "id": "experience-3",
+      "title": "Head of IT Department",
+      "organisation": "Royal Multipurpose Cooperative Society · Basundhara, Kathmandu",
+      "dates": "",
+      "duration": "4+ years",
+      "body": "Led IT administration and systems support within a cooperative financial-services organization.\nAddressed technical problems and supported the technology behind daily business operations.",
+      "category": "Professional",
+      "published": true,
+      "overview": "IT department leadership within a cooperative financial-services organization.",
+      "technical": "IT administration, systems support, and technical problem-solving.",
+      "business": "Technology support for everyday cooperative operations.",
+      "achievements": ""
+    },
+    {
+      "id": "experience-6",
+      "title": "IT Intern",
+      "organisation": "Muktinath Bikas Bank · Corporate Office, Kamaladi",
+      "dates": "",
+      "duration": "3 months",
+      "body": "An IT internship in a corporate banking environment, providing early exposure to technology operations in financial services.",
+      "category": "Internship",
+      "published": true,
+      "overview": "IT internship in a corporate banking environment.",
+      "technical": "",
+      "business": "",
+      "achievements": ""
+    },
+    {
+      "id": "experience-4",
+      "title": "Computer Incharge & IT Technical Head",
+      "organisation": "Ideal Co-Ed. Academy · Lalbandi, Sarlahi",
+      "dates": "",
+      "duration": "5 years",
+      "body": "Oversaw computer and technical support functions in a school environment.\nSupported the academy’s daily IT operations and helped staff address computer-related needs.",
+      "category": "Professional",
+      "published": true,
+      "overview": "Computer and technical support functions in a school environment.",
+      "technical": "Support the academy’s computers and daily IT operations.",
+      "business": "Help staff address computer-related needs in the learning environment.",
+      "achievements": ""
+    },
+    {
+      "id": "experience-7",
+      "title": "Banking Intern",
+      "organisation": "Agricultural Development Bank Ltd. · Ishworpur, Sarlahi",
+      "dates": "",
+      "duration": "7 months",
+      "body": "A banking internship providing early exposure to branch operations and the financial-services workplace.",
+      "category": "Internship",
+      "published": true,
+      "overview": "Banking internship providing exposure to branch operations.",
+      "technical": "",
+      "business": "",
+      "achievements": ""
+    },
+    {
+      "id": "experience-5",
+      "title": "Junior Assistant & Remittance Officer",
+      "organisation": "Shree Phooljor Baba Saving & Credit Cooperative Society · Sarlahi",
+      "dates": "",
+      "duration": "2 years",
+      "body": "Worked in junior assistance and remittance operations within a cooperative.\nSupported day-to-day financial-service and administrative activities.",
+      "category": "Professional",
+      "published": true,
+      "overview": "Junior assistance and remittance operations within a cooperative.",
+      "technical": "",
+      "business": "Day-to-day financial-service and administrative activities.",
+      "achievements": ""
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "AECS CRM",
+      "category": "BUSINESS APPLICATION / EDUCATION CRM",
+      "description": "An operations workspace for Abroad Education Consultancy Services, bringing student admissions, counseling, applications, and office management into one dashboard.",
+      "body": "Purpose: Keep the student journey and everyday consultancy operations organized in one place.\nModules: Leads, student registration, applications, documents, classes, mock tests, finance, and reports.\nOperations: Counseling schedules, staff attendance, leave requests, assignments, and task management.",
+      "image": "./aecs-crm-dashboard.png",
+      "technologies": "Admissions pipeline, Counseling, Finance, HRMS",
+      "live": "mailto:aashishbw@gmail.com?subject=AECS%20CRM%20project%20enquiry",
+      "github": "",
+      "published": true,
+      "challenge": "Coordinate student enquiries, counseling, applications, documents, finance, and staff administration across an education consultancy.",
+      "objectives": "Keep the student journey and everyday consultancy operations organized in one workspace.",
+      "role": "Business requirements analysis, system planning, implementation coordination, business process management, and technical oversight. I translated operational needs into software requirements, coordinated module implementation, reviewed functionality, and supported users.",
+      "implementation": "Understood the consultancy’s operational requirements and translated them into software requirements. Coordinated implementation across student, admissions, counseling, application, document, finance, HR, and reporting workflows. Reviewed system functionality and supported users so the CRM addressed actual day-to-day business processes.",
+      "features": "Student enquiries and lead management.\nStudent registration and admissions.\nCounseling schedules and application tracking.\nDocument management.\nFinance and reporting.\nStaff attendance, leave, assignments, and tasks.\nClasses and mock tests.",
+      "tech_stack": "",
+      "outcomes": "Connected the consultancy’s operational requirements with CRM functionality and implementation coordination. The system brings student management, admissions, counseling, applications, documents, finance, HR, and reporting into its documented scope. No quantified performance outcomes are claimed.",
+      "responsibilities": "Analyze operational requirements and translate them into software requirements.\nSupport system planning and coordinate implementation across modules.\nReview functionality against actual business workflows.\nProvide technical oversight and manage business-process requirements.\nSupport users during implementation and day-to-day use."
+    },
+    {
+      "id": "project-2",
+      "title": "Ashish Portfolio",
+      "category": "PERSONAL PROJECT / WEBSITE",
+      "description": "A home for my professional experience, technical skills, writing, and contact details.",
+      "body": "Purpose: Make my professional background easy to explore.\nFeatures: Responsive pages, CV download, editable content, and an AI assistant.",
+      "image": "/assets/media/portfolio-preview.webp",
+      "technologies": "HTML, CSS, JavaScript, Supabase, Vercel",
+      "live": "#home",
+      "github": "",
+      "published": true,
+      "role": "Personal professional portfolio, with architecture and integrations verified in this repository.",
+      "tech_stack": "HTML, CSS, JavaScript, Supabase, Botpress, Vercel functions, Python, ReportLab",
+      "implementation": "Static pages and reusable JavaScript renderers, with Supabase-backed published content and administrator tools. Vercel serves protected contact and PDF CV functions; Botpress supplies the portfolio assistant.",
+      "features": "Responsive public pages and light/dark themes.\nEditable content, private drafts, and version history.\nProtected contact form and generated PDF CV.\nProject case studies and a searchable knowledge hub.",
+      "objectives": "Make professional information accessible and consistent across the portfolio and resume.",
+      "challenge": "Give employers and professional contacts a clear way to explore career evidence and get in touch.",
+      "outcomes": "A central reference for professional information, projects, learning, and contact."
+    },
+    {
+      "id": "project-3",
+      "title": "Starting a Career in IT",
+      "category": "WRITING / CAREER GUIDE",
+      "description": "A beginner's roadmap through IT support, networking, Linux, cloud, cybersecurity, and practical projects.",
+      "body": "Audience: People taking their first steps into technology.\nFocus: Foundations, learning paths, certifications, and hands-on practice.",
+      "image": "/assets/starting-career-it.jpg",
+      "technologies": "IT support, Networking, Career development",
+      "live": "./blog.html",
+      "github": "",
+      "published": true
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-1",
+      "title": "Infrastructure & Networking",
+      "description": "Computer hardware maintenance, network troubleshooting, and systems support.",
+      "technologies": "Networking, Hardware repair, CCNA knowledge",
+      "category": "Technical",
+      "icon": "network",
+      "published": true
+    },
+    {
+      "id": "skill-2",
+      "title": "Business Application Support",
+      "description": "Business application support across financial services, schools, CRM workflows, and HR and payroll systems.",
+      "technologies": "Banking software, Cooperative systems, School systems, CRM systems, HR and payroll systems, User support",
+      "category": "Technical",
+      "icon": "support",
+      "published": true
+    },
+    {
+      "id": "skill-3",
+      "title": "Documentation & Productivity",
+      "description": "Everyday reporting, documentation, presentations, and communication.",
+      "technologies": "Microsoft Word, Excel, PowerPoint",
+      "category": "Business",
+      "icon": "document",
+      "published": true
+    },
+    {
+      "id": "skill-4",
+      "title": "Web & Visual Tools",
+      "description": "Website development and visual tools for digital and print work.",
+      "technologies": "Web development, Photoshop, CorelDRAW",
+      "category": "Creative",
+      "icon": "code",
+      "published": true
+    },
+    {
+      "id": "skill-5",
+      "title": "Financial & Business Operations",
+      "description": "Experience connecting financial operations with technology and business systems.",
+      "technologies": "Finance, Remittance, IT administration",
+      "category": "Finance",
+      "icon": "chart",
+      "published": true
+    },
+    {
+      "id": "skill-6",
+      "title": "Support Coordination",
+      "description": "Technical leadership, service coordination, and practical problem-solving.",
+      "technologies": "Coordination, Communication, Technical leadership",
+      "category": "Management",
+      "icon": "team",
+      "published": true
+    }
+  ],
+  "certifications": [
+    {
+      "id": "british-council-uk-agent-2026",
+      "title": "UK Agent and Counsellor Training",
+      "organisation": "British Council · Delivered by ICEF Academy",
+      "dates": "Awarded 21 March 2026 · Valid for two years from issue",
+      "description": "Awarded to Ashish Upadhyaya in the role of Agent at Abroad Education Consultancy Services Pvt. Ltd. This professional training relates to supporting and counseling students considering UK study, and complements my work in education consultancy. Certificate code: 101518.",
+      "image": "/certificates/british-council-uk-agent-2026.png",
+      "url": "/certificates/british-council-uk-agent-2026.pdf",
+      "published": true,
+      "category": "Professional Development",
+      "credential_id": "101518"
+    },
+    {
+      "id": "cisco-introduction-cybersecurity-2026",
+      "title": "Introduction to Cybersecurity",
+      "organisation": "Cisco Networking Academy",
+      "dates": "Issued 3 November 2026",
+      "description": "Completed Cisco Networking Academy’s introductory cybersecurity course, covering online safety, common cyber threats, attacks and vulnerabilities, and ways individuals and organizations can protect their data and systems. This foundational learning complements my work in IT support and networking.",
+      "image": "/certificates/cisco-introduction-cybersecurity-2026.png",
+      "url": "/certificates/cisco-introduction-cybersecurity-2026.png",
+      "published": true,
+      "category": "Cybersecurity",
+      "credential_id": "",
+      "download": "/certificates/cisco-introduction-cybersecurity-2026.png"
+    },
+    {
+      "id": "cisco-endpoint-security-2026",
+      "title": "Endpoint Security",
+      "organisation": "Cisco Networking Academy",
+      "dates": "Completed 5 November 2026",
+      "description": "Completed Endpoint Security through Cisco Networking Academy. This course completion supports my continued professional learning in cybersecurity and the protection of endpoint devices, complementing my work in IT support and networking.",
+      "image": "/certificates/cisco-endpoint-security-updated-2026.png",
+      "url": "/certificates/cisco-endpoint-security-updated-2026.pdf",
+      "published": true,
+      "category": "Cybersecurity",
+      "credential_id": ""
+    }
+  ],
+  "insights": [
+    {
+      "id": "it-career-guide",
+      "title": "How to Build a Successful Career in IT From Zero",
+      "slug": "starting-a-career-in-it",
+      "summary": "A practical roadmap covering IT support, networking, Linux, cloud, cybersecurity, certifications and hands-on projects.",
+      "body": "1. Can You Start an IT Career With Zero Background?Yes. Information technology has many pathways beyond software development. Technical support, networking, systems administration, cloud operations, cybersecurity and application support all offer opportunities for people who learn practical skills—even if their degree is in a different subject.Some employers require specific qualifications, but many evaluate your troubleshooting skills, project experience, communication and willingness to learn. Your goal is to build credible evidence that you can solve real problems.Start here: You do not need to know everything. Learn computer fundamentals first, practice consistently, and gradually choose a specialization.\n2. Understand the Different Fields of ITBefore choosing a career, understand what the main specialties involve:🖥️IT SupportFix hardware, software, login, printer and application problems for users.🌐NetworkingConfigure and troubleshoot routers, switches, Wi-Fi and connectivity.⚙️System AdministrationManage servers, accounts, permissions, backups and business infrastructure.☁️Cloud ComputingOperate virtual infrastructure and services on cloud platforms.🔐CybersecurityProtect systems, manage access and monitor for security issues.💻DevelopmentBuild websites, applications and automated tools using code.For most complete beginners: IT support and networking provide a useful starting foundation, even if you eventually specialize elsewhere.\n3. Month 1: Learn Computer FundamentalsUnderstand the parts of a computer and how they work together. Learn about the CPU, RAM, SSD/HDD, motherboard, power supply, operating system, applications, device drivers and storage.Practice checklistIdentify the main components inside a computer.Check CPU, RAM, disk and Windows version on your PC.Understand the difference between hardware and software faults.Learn safe installation and replacement of RAM or storage on a spare machine.Practice backing up important files before changing a system.Always disconnect power before opening a computer and follow basic electrical and electrostatic safety procedures.\n4. Month 2: Master Windows BasicsWindows support skills are widely useful in office IT environments. Learn installation, updates, drivers, accounts, Task Manager, Device Manager, Disk Management, Event Viewer, services and basic PowerShell.Useful troubleshooting commandsipconfig /all       # View network configuration\nping 8.8.8.8       # Test IP connectivity\nnslookup example.com # Test DNS resolution\ntracert example.com # Trace a network route\nsysteminfo         # View system details\nsfc /scannow       # Check protected system filesProject: Install Windows on a spare device or virtual machine, create user accounts, update drivers and write a short installation guide with screenshots.\n5. Month 3: Learn Networking FundamentalsNetworking explains how computers communicate. Begin with IP addresses, subnet masks, default gateways, DNS, DHCP, LAN/WAN, Wi-Fi, routers, switches, firewalls, and the TCP/IP model.IP addressAddress used for communication on an IP network.DNSResolves domain names into records such as IP addresses.DHCPAutomatically provides devices with network settings.GatewayUsually the router used to reach other networks.Project: Draw your home network, identify your router's address, run connectivity tests, and document how you diagnosed a simulated DNS failure.\n6. Month 4: Build IT Support SkillsHelp desk work combines technical knowledge with patient communication. Practice a repeatable troubleshooting process: identify → investigate → test → fix → verify → document.Work through sample incidents: slow PC, printer not working, failed software installation, no internet, forgotten password, browser errors and application login failures.Portfolio case study: “User cannot open a website.” Record the symptoms, checks performed, root cause, solution and confirmation that access was restored. Never expose private user data.\n7. Month 5: Explore LinuxLinux powers many servers and cloud environments. Install Ubuntu in a virtual machine and learn directory navigation, users, file permissions, package installation, processes, services and logs.pwd          # Current folder\nls -la       # List files and permissions\ncd /var/log  # Move into a directory\nip addr      # Show network interfaces\nsudo apt update # Refresh package metadataProject: Create a Linux user, install a package, inspect logs and document what each command does.\n8. Months 6–7: Practice System AdministrationLearn Windows Server, Active Directory Domain Services, user and group management, file shares, permissions, Group Policy, backups and virtualization.Project: Build a virtual office lab with a Windows Server evaluation VM and a compatible Windows client. Create test users and groups, share a folder, apply permissions and verify access. Use only licensed or permitted evaluation software.\n9. Month 8: Learn Basic ScriptingAdvanced programming is not required for every IT role, but basic automation saves time. Start with PowerShell for Windows, Bash for Linux, or Python for general-purpose tasks.Project ideas: create a system-information report, automate a safe file organization task, or write a script that checks whether a host responds to network requests.\n10. Month 9: Understand Cloud ComputingLearn the differences between IaaS, PaaS and SaaS, then explore virtual machines, storage, cloud networking, identity and access management, monitoring and pricing.Begin with Microsoft Azure or AWS fundamentals. Build a small cloud-hosted webpage or virtual-server lab using a free learning environment where possible. Set budget alerts and review charges before enabling billable services.\n11. Month 10: Learn Cybersecurity EssentialsSecurity matters in every IT role. Study confidentiality, integrity and availability; multifactor authentication; least privilege; patching; phishing; firewalls; encryption; backups and incident reporting.Project: Secure a test machine, enable automatic updates and MFA where supported, review basic security logs and document a backup-and-restore test. Only test systems you own or are authorized to use.\n12. Which IT Certifications Are Worth Considering?CertificationBest forCompTIA A+Beginner hardware, OS and IT supportCompTIA Network+Networking foundationsCisco CCNADeeper networking and network operationsMicrosoft AZ-900Azure cloud fundamentalsAWS Cloud PractitionerAWS cloud fundamentalsCompTIA Security+Foundational security conceptsCertifications can demonstrate knowledge, but projects and practical skills are equally important. Exams may cost money; study first and pay only when a credential supports your career goals.\n13. Your Complete 12-Month RoadmapThis is a suggested plan for someone studying around 10–15 hours per week. Timelines vary and are not job guarantees.01Computer hardware & software02Windows installation & troubleshooting03Networking & connectivity04Help desk case studies05Linux fundamentals06Windows Server lab07Active Directory & permissions08PowerShell / scripting09Cloud fundamentals & small deployment10Defensive cybersecurity11Portfolio & technical writing12CV, interviews & job applications\n14. Build a Portfolio Without Professional ExperienceCreate a home lab using a spare computer or virtual machines. Publish projects that show what problem you solved, what you tried, what worked, and what you learned.Good beginner projects include a Windows installation guide, a home-network diagram, a troubleshooting case study, a Linux setup guide, a basic PowerShell script and a small website.Include screenshots and clear documentation, but remove passwords, keys, private addresses and personal information before publishing.\n15. How to Land Your First IT JobSearch for IT Support Intern, Help Desk Technician, Desktop Support Technician, Junior IT Assistant, Technical Support Representative and Application Support Associate roles.Tailor your CV to the responsibilities in each job description.Highlight hands-on projects and relevant skills.Prepare to explain DNS, DHCP, IP addresses and your troubleshooting process.Practice clear, calm communication with nontechnical users.Apply before you feel like an expert, while remaining truthful about your abilities.\n16. Mistakes to AvoidLearning everything at once: focus on fundamentals before specializing.Only watching videos: practice every important concept.Collecting certificates without projects: show evidence of practical skills.Skipping documentation: write down your steps and results.Expecting instant progress: track improvement month by month.\n17. Free Learning ResourcesUse official learning resources wherever possible:Cisco Networking Academy ↗ — networking and cybersecurity learning.Microsoft Learn ↗ — Windows, Azure and Microsoft technologies.freeCodeCamp ↗ — programming and web development.AWS Skill Builder ↗ — AWS learning materials.Ubuntu Tutorials ↗ — Linux tutorials.Some learning content is free, while certificates, labs or exams may involve fees.\n18. Frequently Asked QuestionsCan I work in IT without an IT degree?Yes, many roles value skills and experience, although some employers require formal qualifications.Do I need to learn programming?Not for every entry-level IT support role. Basic scripting becomes increasingly useful as you progress.How long does it take to learn IT?Several months can build foundational skills with consistent practice. Professional proficiency develops over longer periods.Which career path should I choose first?IT support and networking offer a broad base for many beginners. Choose your next specialization after hands-on exploration.Can I learn IT for free?Yes, many educational resources are free. Some certification exams, equipment and cloud services cost money.\n19. Final Thoughts: Start Small, Keep BuildingYou do not need to become an expert overnight. Begin with one concept, practice it, document what you learned, and move to the next. Your background does not have to define your future in technology.“You don't need to know everything to begin. You simply need to begin.”Build the foundation. Solve real problems. Keep learning.\nAUABOUT THE AUTHORAashish UpadhyayaIT professional and Support Manager focused on technical support, networking, troubleshooting and practical technology education.Get in touch ↗\nFound this helpful? Share it:Share article ↗Copy link",
+      "category": "IT Careers",
+      "image": "/assets/starting-career-it.jpg",
+      "url": "/blog.html",
+      "featured": true,
+      "published": true,
+      "published_on": ""
+    }
+  ],
+  "businessSystems": [
+    {
+      "title": "School Management Systems",
+      "description": "Products I have worked with in school and education-management environments.",
+      "tags": [
+        "Brilliant Software",
+        "Veda MIS and ERP",
+        "Paathshala",
+        "Genius Education System",
+        "Digital Nepal"
+      ],
+      "link": "#experience",
+      "label": "Explore education experience"
+    },
+    {
+      "title": "Cooperative Software",
+      "description": "Products I have worked with across cooperative business and financial-system environments.",
+      "tags": [
+        "Synergytech Solution",
+        "Infinity",
+        "Microbanker",
+        "Cosys"
+      ],
+      "link": "#experience",
+      "label": "Explore cooperative experience"
+    },
+    {
+      "title": "HR & Payroll Applications",
+      "description": "Experience working with HR/payroll products and the organizational workflows they support.",
+      "tags": [
+        "Nimble HRMS",
+        "Rigo HR",
+        "AlineBMS",
+        "Nepal HRM",
+        "Hajir Khata"
+      ],
+      "link": "#skills",
+      "label": "Explore application-support expertise"
+    },
+    {
+      "title": "Education Consultancy & CRM",
+      "description": "Consultancy and CRM products I have worked with, including the AECS project documented in this portfolio.",
+      "tags": [
+        "Agentcis",
+        "AECS CRM",
+        "KudoCRM",
+        "PaceCRM",
+        "Consularly"
+      ],
+      "link": "/projects/aecs-crm.html",
+      "label": "Read the AECS CRM case study"
+    },
+    {
+      "title": "Banking Applications",
+      "description": "Banking products I have worked with. Product-specific responsibilities are described only where documented.",
+      "tags": [
+        "Pumori",
+        "Temenos"
+      ],
+      "link": "#experience",
+      "label": "Explore financial-services experience"
+    },
+    {
+      "title": "Mobile Banking Applications",
+      "description": "Mobile banking products I have worked with; experience is presented separately from software development authorship.",
+      "tags": [
+        "Microbanker",
+        "MFin",
+        "iSmart"
+      ],
+      "link": "#skills",
+      "label": "Explore technical support expertise"
+    }
+  ],
+  "education": [
+    {
+      "title": "Bachelor in Business Studies (BBS)",
+      "organisation": "Shree Narayan Multiple Campus · Ishworpur, Sarlahi"
+    },
+    {
+      "title": "Intermediate (+2)",
+      "organisation": "Shree Narayan Multiple Campus · Ishworpur, Sarlahi"
+    },
+    {
+      "title": "School Leaving Certificate (SLC)",
+      "organisation": "Gyanodaya Secondary English School · Ishworpur, Sarlahi"
+    }
+  ]
+}

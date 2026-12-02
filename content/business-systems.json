@@ -1,0 +1,74 @@
+[
+  {
+    "title": "School Management Systems",
+    "description": "Products I have worked with in school and education-management environments.",
+    "tags": [
+      "Brilliant Software",
+      "Veda MIS and ERP",
+      "Paathshala",
+      "Genius Education System",
+      "Digital Nepal"
+    ],
+    "link": "#experience",
+    "label": "Explore education experience"
+  },
+  {
+    "title": "Cooperative Software",
+    "description": "Products I have worked with across cooperative business and financial-system environments.",
+    "tags": [
+      "Synergytech Solution",
+      "Infinity",
+      "Microbanker",
+      "Cosys"
+    ],
+    "link": "#experience",
+    "label": "Explore cooperative experience"
+  },
+  {
+    "title": "HR & Payroll Applications",
+    "description": "Experience working with HR/payroll products and the organizational workflows they support.",
+    "tags": [
+      "Nimble HRMS",
+      "Rigo HR",
+      "AlineBMS",
+      "Nepal HRM",
+      "Hajir Khata"
+    ],
+    "link": "#skills",
+    "label": "Explore application-support expertise"
+  },
+  {
+    "title": "Education Consultancy & CRM",
+    "description": "Consultancy and CRM products I have worked with, including the AECS project documented in this portfolio.",
+    "tags": [
+      "Agentcis",
+      "AECS CRM",
+      "KudoCRM",
+      "PaceCRM",
+      "Consularly"
+    ],
+    "link": "/projects/aecs-crm.html",
+    "label": "Read the AECS CRM case study"
+  },
+  {
+    "title": "Banking Applications",
+    "description": "Banking products I have worked with. Product-specific responsibilities are described only where documented.",
+    "tags": [
+      "Pumori",
+      "Temenos"
+    ],
+    "link": "#experience",
+    "label": "Explore financial-services experience"
+  },
+  {
+    "title": "Mobile Banking Applications",
+    "description": "Mobile banking products I have worked with; experience is presented separately from software development authorship.",
+    "tags": [
+      "Microbanker",
+      "MFin",
+      "iSmart"
+    ],
+    "link": "#skills",
+    "label": "Explore technical support expertise"
+  }
+]

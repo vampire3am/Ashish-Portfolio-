@@ -1,0 +1,7 @@
+@view-transition{navigation:auto}
+::view-transition-group(root){animation-duration:.65s}
+::view-transition-old(root){animation:route-leave .35s cubic-bezier(.65,0,.35,1) both}
+::view-transition-new(root){animation:route-arrive .65s cubic-bezier(.16,1,.3,1) both;mix-blend-mode:normal}
+@keyframes route-leave{to{opacity:0;transform:translateY(-24px)}}
+@keyframes route-arrive{from{opacity:.3;transform:translateY(35px);clip-path:inset(12% 0 0 0)}to{opacity:1;transform:none;clip-path:inset(0)}}
+@media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root),::view-transition-group(root){animation:none!important}}
